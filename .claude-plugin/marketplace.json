@@ -10,6 +10,16 @@
   },
   "plugins": [
     {
+      "name": "arabic-docx",
+      "source": "./skills/arabic-docx",
+      "description": "Builds Arabic right-to-left Word .docx files (Saudi thesis house style; English in APA 7), from a Claude Doc or written directly. Use for Claude Doc to Word (تحويل المستند إلى ورد), a Word file with no Claude Doc (docx مباشرة), or a formal report with cover and contents (غلاف + فهرس).",
+      "author": {
+        "name": "EngDawood"
+      },
+      "homepage": "https://github.com/EngDawood/claude-doc-to-docx-arabic/tree/main/skills/arabic-docx",
+      "category": "Documents & Academic Writing"
+    },
+    {
       "name": "arabic-localization-rtl",
       "source": "./skills/arabic-localization-rtl",
       "description": "Guide Arabic software localization, RTL layout adaptation, bidirectional text (BiDi) handling, Arabic typography, and pluralization. Use when building or refactoring UI components for Arabic, adapting CSS/Tailwind for RTL, handling mixed Arabic/English strings, or configuring i18next/Intl for Arabic locales (ar-SA, ar-EG, ar).",
@@ -46,7 +56,7 @@
       "author": {
         "name": "EngDawood"
       },
-      "homepage": "https://github.com/EngDawood/claude-doc-to-docx-arabic/tree/main/skills/doc-to-word-rtl",
+      "homepage": "https://github.com/EngDawood/awesome-arabic-claude-skills/tree/main/skills/doc-to-word-rtl",
       "category": "Documents & Academic Writing"
     },
     {

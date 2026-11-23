@@ -2,9 +2,22 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-arabic-claude-skills",
   "description": "Curated directory and registry of Arabic skills and commands for Claude Code and AI agents",
-  "total_skills": 6,
+  "total_skills": 7,
   "total_commands": 0,
   "skills": [
+    {
+      "id": "arabic-docx",
+      "name": "arabic-docx",
+      "title_ar": "تحويل مستندات Claude إلى ورد (عربي RTL و APA)",
+      "category": "Documents & Academic Writing",
+      "type": "synced",
+      "upstream_repo": "EngDawood/claude-doc-to-docx-arabic",
+      "owner": "EngDawood",
+      "description": "Builds Arabic right-to-left Word .docx files (Saudi thesis house style; English in APA 7), from a Claude Doc or written directly. Use for Claude Doc to Word (تحويل المستند إلى ورد), a Word file with no Claude Doc (docx مباشرة), or a formal report with cover and contents (غلاف + فهرس).",
+      "path": "skills/arabic-docx/SKILL.md",
+      "url": "https://github.com/EngDawood/claude-doc-to-docx-arabic/tree/main/skills/arabic-docx",
+      "install_cmd": "npx skills add EngDawood/claude-doc-to-docx-arabic --skill arabic-docx"
+    },
     {
       "id": "arabic-localization-rtl",
       "name": "arabic-localization-rtl",
@@ -49,13 +62,13 @@
       "name": "doc-to-word-rtl",
       "title_ar": "تحويل مستندات Claude إلى ورد (عربي RTL و APA)",
       "category": "Documents & Academic Writing",
-      "type": "synced",
-      "upstream_repo": "EngDawood/claude-doc-to-docx-arabic",
+      "type": "native",
+      "upstream_repo": null,
       "owner": "EngDawood",
       "description": "Exports a Claude Doc (claude.ai artifact link) to a Word .docx, Arabic docs in a right-to-left Saudi thesis house style and English docs in APA 7. Use when asked to turn a Claude Doc into Word, docx, ملف وورد or تحويل المستند إلى ورد. Also read for a formal Arabic Word report with a cover page, table of contents and APA references (docx فورمال, غلاف + فهرس).",
       "path": "skills/doc-to-word-rtl/SKILL.md",
-      "url": "https://github.com/EngDawood/claude-doc-to-docx-arabic/tree/main/skills/doc-to-word-rtl",
-      "install_cmd": "npx skills add EngDawood/claude-doc-to-docx-arabic --skill doc-to-word-rtl"
+      "url": "https://github.com/EngDawood/awesome-arabic-claude-skills/tree/main/skills/doc-to-word-rtl",
+      "install_cmd": "npx skills add EngDawood/awesome-arabic-claude-skills --skill doc-to-word-rtl"
     },
     {
       "id": "presentation",
