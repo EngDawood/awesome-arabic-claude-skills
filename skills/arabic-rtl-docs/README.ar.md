@@ -22,7 +22,7 @@
 
 ## ما الذي تفعله
 
-عندما يُولِّد Claude مستنداً بصيغة `.docx` (أو `.pptx` / `.xlsx`) يحتوي على عربية أو عبرية أو فارسية أو أردية أو أيِّ سكربتٍ يُكتب من اليمين لليسار، تَجعل هذه الإضافة Claude يقوم بـ:
+عندما يُولِّد Claude مستنداً بصيغة `.docx` (أو PDF) يحتوي على عربية أو عبرية أو فارسية أو أردية أو أيِّ سكربتٍ يُكتب من اليمين لليسار، تَجعل هذه الإضافة Claude يقوم بـ:
 
 1. استخدام المحاذاة المنطقية (`start`/`end`) بدل الفيزيائية (`left`/`right`) في التوليد.
 2. حقن **الطبقات الست** الفعليَّة التي يفحصها Word (الجدول الكامل أدناه).
@@ -30,52 +30,50 @@
 
 ## التثبيت
 
-### Cowork (تطبيق Claude لسطح المكتب)
+كل إصدار في [صفحة الإصدارات](https://github.com/muhmoosa/claude-arabic-docs/releases/latest) يحتوي ملف `arabic-rtl-docs.skill` جاهزاً. هذا الرابط يعطيك أحدث نسخة دائماً:
 
-1. نزِّل [`claude-arabic-docs.skill`](./claude-arabic-docs.skill) (أو ابنِه: راجع "البناء من المصدر" أدناه).
-2. في Cowork: انقر منتقي الإضافات ← تثبيت إضافة ← اختر ملف `.skill`.
+**[⬇ تنزيل arabic-rtl-docs.skill](https://github.com/muhmoosa/claude-arabic-docs/releases/latest/download/arabic-rtl-docs.skill)**
+
+### تطبيق Claude (الويب وسطح المكتب وCowork)
+
+1. نزِّل ملف `.skill` من الرابط أعلاه.
+2. في Claude، افتح إعدادات المهارات (Skills) وارفع الملف. إن كانت نسخة أقدم مثبّتة فاحذفها أولاً حتى لا تعمل إلا نسخة واحدة.
 
 ### Claude Code (واجهة الأوامر)
 
 ```bash
-# انسخ مجلد الإضافة إلى مسار إضافات Claude Code
-cp -r claude-arabic-docs ~/.claude/skills/
+curl -fL -o /tmp/arabic-rtl-docs.skill https://github.com/muhmoosa/claude-arabic-docs/releases/latest/download/arabic-rtl-docs.skill
+unzip -o /tmp/arabic-rtl-docs.skill -d ~/.claude/skills/   # يُثبَّت في ~/.claude/skills/arabic-rtl-docs
 ```
 
-### Claude.ai (الويب)
-
-الإضافات حالياً غير قابلة للتثبيت عبر واجهة الويب. استخدم Cowork أو Claude Code.
+للتحديث، أعد تشغيل الأمرين نفسيهما؛ الخيار `unzip -o` يستبدل الملفات القديمة.
 
 ## الاستخدام
 
 بعد التثبيت، تَنشَط الإضافة تلقائياً عند رصد Claude لأي طلبٍ يتعلَّق بمستندٍ عربي/RTL. لا حاجة لاستدعاءٍ يدوي. إن أردت أن تكون صريحاً:
 
-> "أنشئ لي مستند Word عربياً عن كذا، واستخدم إضافة claude-arabic-docs."
+> "أنشئ لي مستند Word عربياً عن كذا، واستخدم إضافة arabic-rtl-docs."
 
 إن أردت تشغيل السكربتات المضمَّنة يدوياً:
 
 ```bash
-# تقوية أي ملف .docx موجود (في مكانه)
-python scripts/harden_rtl.py document.docx
+# معالجة أي ملف .docx (في مكانه، أو إلى ملف ثانٍ)
+python3 scripts/harden_rtl.py document.docx
+python3 scripts/harden_rtl.py input.docx output.docx
 
-# أو إلى ملف مختلف
-python scripts/harden_rtl.py input.docx -o output.docx
+# فحص فقط: يسرد ما سيتغيّر ويخرج بالرمز 1 ما لم يكن الملف سليماً. أسطر "warn:" تنبيهات على المحتوى
+# (مقاطع تخلط العربية باللاتينية، ترقيم لاتيني، خطوط خاصة بويندوز) ولا تُفشل الفحص.
+python3 scripts/harden_rtl.py document.docx --check
 
-# تقرير مفصَّل عمَّا تغيَّر
-python scripts/harden_rtl.py document.docx --report
+# لغة RTL أخرى
+python3 scripts/harden_rtl.py document.docx --lang he-IL   # عبرية
+python3 scripts/harden_rtl.py document.docx --lang fa-IR   # فارسية
 
-# فحص قواعد RTL على مستوى المحتوى — يُنهي بالرمز 1 عند وجود أخطاء
-python scripts/harden_rtl.py document.docx --validate
+# ملف PDF من الملف المُعالَج (يجب تثبيت الخطوط: fc-list :lang=ar family)
+soffice --headless --convert-to pdf document.docx
 
-# الفحص مع إعادة كتابة jc="right" إلى "start" حيث يكون ذلك آمناً بلا لبس
-python scripts/harden_rtl.py document.docx --validate --fix-jc
-
-# لغة RTL مختلفة
-python scripts/harden_rtl.py document.docx --locale he-IL   # عبرية
-python scripts/harden_rtl.py document.docx --locale fa-IR   # فارسية
-
-# تحويل الأرقام والترقيم في نصٍّ عربي
-echo "بمبلغ 375,000 ريال (15%)" | python scripts/arabic_numerals.py
+# تحويل الأرقام والترقيم في النص العربي (من stdin إلى stdout)
+echo "بمبلغ 375,000 ريال (15%)" | python3 scripts/arabic_numerals.py
 # → "بمبلغ ٣٧٥٬٠٠٠ ريال (١٥٪)"
 ```
 
@@ -115,7 +113,7 @@ claude-arabic-docs/
 ├── LICENSE                        MIT
 ├── CHANGELOG.md                   تاريخ اكتشاف كل قاعدة
 ├── scripts/
-│   ├── harden_rtl.py              معالجة لاحقة لأي .docx — تطبق الطبقات الست + وضع الفحص --validate
+│   ├── harden_rtl.py              إصلاح أي .docx أو فحصه بـ --check
 │   └── arabic_numerals.py         تحويل الأرقام الغربية والترقيم اللاتيني إلى صيغ عربية
 ├── references/
 │   └── python-docx-template.md    طبقة مساعِدة جاهزة لـ python-docx (تُطبّق القواعد ١–٨ بالبناء)
@@ -127,14 +125,15 @@ claude-arabic-docs/
 ## البناء من المصدر
 
 ```bash
-git clone https://github.com/<your-username>/claude-arabic-docs
+git clone https://github.com/muhmoosa/claude-arabic-docs
 cd claude-arabic-docs
 
-# حزم ملف .skill (هو فقط ZIP عادي يحتوي SKILL.md والسكربتات والمراجع)
-python -m zipfile -c claude-arabic-docs.skill SKILL.md scripts/ references/
+# حزم ملف .skill: ملف ZIP عادي يحتوي مجلد arabic-rtl-docs/ وفيه SKILL.md والسكربتات والمراجع
+mkdir -p build/arabic-rtl-docs && cp -R SKILL.md scripts references build/arabic-rtl-docs/
+(cd build && zip -qr ../arabic-rtl-docs.skill arabic-rtl-docs)
 
 # اختبار تشغيل سكربت التقوية
-python scripts/harden_rtl.py examples/sample-output.docx --report
+python3 scripts/harden_rtl.py examples/sample-output.docx --check
 ```
 
 ## الترخيص
