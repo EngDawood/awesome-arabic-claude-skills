@@ -1,0 +1,29 @@
+[
+  {
+    "repo": "EngDawood/arabic-video-subtitles-skill",
+    "dir": "skills/arabic-subtitling-guidelines",
+    "name": "arabic-subtitling",
+    "title_ar": "معايير الترجمة المرئية والتفريغ العربي (Netflix TTSG)",
+    "category": "Media & Localization"
+  },
+  {
+    "repo": "EngDawood/video-caption",
+    "dir": "skills/video-caption-mcp"
+  },
+  {
+    "repo": "muhmoosa/claude-arabic-docs"
+  },
+  {
+    "repo": "EngDawood/claude-doc-to-docx-arabic"
+  },
+  {
+    "repo": "karem505/karem-arabic-presentation",
+    "dir": "skills/presentation",
+    "branch": "master"
+  },
+  {
+    "repo": "humanpen/humanpen-skill",
+    "title_ar": "HumanPen — أنسنة مستندات DOCX/PPTX وإعادة صياغتها بلغة المستند الأصلية (35 لغة، منها العربية)",
+    "category": "Documents & Academic Writing"
+  }
+]
