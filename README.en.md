@@ -101,6 +101,7 @@ Model Context Protocol (MCP) servers and tools that support Arabic content and r
 | :--- | :--- | :--- |
 | **Arabic Scholar MCP** | MCP server for academic research, textual verification, and access to heritage and Islamic sources | [Repository](https://github.com/EngDawood/arabic-scholar-mcp-server) |
 | **Arabic Video Subtitles Skill** | Standards and rules for Arabic subtitling and transcription (Netflix TTSG) | [Repository](https://github.com/EngDawood/arabic-video-subtitles-skill) |
+| **Health Vietnam** | 15-language clinical reference & tools (full RTL Arabic edition at `healthvietnam.com/ar`), zero-auth remote MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools: 60 browser-private calculators, 52 health quizzes across 28 specialties, 134,700+ medical facilities), and 5 `SKILL.md` skills (`CC-BY-4.0`, Zero-PHI) | [Repository](https://github.com/healthvietnam/healthvietnam.com) |
 | **Thmanyah Font Web** | Web package for the Thmanyah fonts and modern Arabic typography | [Repository](https://github.com/EngDawood/thmanyah-font-web) |
 
 ---
