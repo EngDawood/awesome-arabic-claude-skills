@@ -108,6 +108,7 @@ mkdir -p .claude/skills && cp -r /path/to/awesome-arabic-claude-skills/skills/ar
 | :--- | :--- | :--- |
 | **Arabic Scholar MCP** | مخدم MCP للبحث الأكاديمي والتحقيق والوصول للمصادر التراثية والإسلامية | [المستودع](https://github.com/EngDawood/arabic-scholar-mcp-server) |
 | **Arabic Video Subtitles Skill** | دليل معايير وقواعد الترجمة المرئية والتفريغ النصي العربي (Netflix TTSG) | [المستودع](https://github.com/EngDawood/arabic-video-subtitles-skill) |
+| **Health Vietnam** | مكتبة صحية بـ 15 لغة (تشمل واجهة عربية كاملة RTL) ومخدم MCP بدون مصادقة (`https://healthvietnam.com/mcp`) يضم 12 أداة للقراءة فقط (60 حاسبة سريرية، 52 اختبارًا صحيًا في 28 تخصصًا، 134,700+ منشأة طبية، و5 مهارات `SKILL.md` — مرجع تعليمي Zero-PHI) | [المستودع](https://github.com/healthvietnam/healthvietnam.com) |
 | **Thmanyah Font Web** | حزمة وتطبيق ويب لخطوط ثمانية ودعم التيبوغرافيا العربية الحديثة | [المستودع](https://github.com/EngDawood/thmanyah-font-web) |
 
 ---
