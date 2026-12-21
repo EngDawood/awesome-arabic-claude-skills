@@ -60,6 +60,16 @@
       "category": "Documents & Academic Writing"
     },
     {
+      "name": "humanpen",
+      "source": "./skills/humanpen",
+      "description": "Humanize document files with HumanPen to lower their AI-detection score. Rewrite a whole .docx/.pptx, or only the passages a Turnitin/iThenticate AI report flagged, while keeping every fact, number, citation, table and formula intact. Also converts citations to one style (APA, MLA, IEEE, GB/T 7714), condenses a document to a word budget, and translates while preserving layout. Use when the user points at a document FILE (.docx/.pptx; translate also takes .pdf/.xlsx/.epub/.html/.txt) or such an AI report and wants any of these; not for text pasted into chat. Also hands a whole research, data analysis or writing task, with its files, to HumanPen's cloud agents (`project` commands).",
+      "author": {
+        "name": "humanpen"
+      },
+      "homepage": "https://github.com/humanpen/humanpen-skill",
+      "category": "Documents & Academic Writing"
+    },
+    {
       "name": "presentation",
       "source": "./skills/presentation",
       "description": "Convert any content (markdown, text, documents, research) into stunning single-file HTML presentations with full Arabic support, SVG icons, beautiful animations, and motion graphics. Use when creating slideshows, converting documents to presentations, or building visual content.",
