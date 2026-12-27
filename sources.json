@@ -25,5 +25,12 @@
     "repo": "humanpen/humanpen-skill",
     "title_ar": "HumanPen — أنسنة مستندات DOCX/PPTX وإعادة صياغتها بلغة المستند الأصلية (35 لغة، منها العربية)",
     "category": "Documents & Academic Writing"
+  },
+  {
+    "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "dir": "skills/content-translation",
+    "name": "content-translation",
+    "title_ar": "توطين المحتوى العربي لمحركات البحث",
+    "category": "Media & Localization"
   }
 ]
