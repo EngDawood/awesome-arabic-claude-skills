@@ -50,6 +50,16 @@
       "category": "Media & Localization"
     },
     {
+      "name": "content-translation",
+      "source": "./skills/content-translation",
+      "description": "Translate and localize content for international SEO. Use when the user asks to \"translate content\", \"localize my site\", \"multilingual SEO\", \"translate to <language>\", \"international SEO\", \"hreflang\", \"multi-language website\", \"global content strategy\", or wants to expand to new markets.",
+      "author": {
+        "name": "akii-technologies-ltd"
+      },
+      "homepage": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/content-translation",
+      "category": "Media & Localization"
+    },
+    {
       "name": "doc-to-word-rtl",
       "source": "./skills/doc-to-word-rtl",
       "description": "Exports a Claude Doc (claude.ai artifact link) to a Word .docx, Arabic docs in a right-to-left Saudi thesis house style and English docs in APA 7. Use when asked to turn a Claude Doc into Word, docx, ملف وورد or تحويل المستند إلى ورد. Also read for a formal Arabic Word report with a cover page, table of contents and APA references (docx فورمال, غلاف + فهرس).",
