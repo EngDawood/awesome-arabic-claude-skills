@@ -27,7 +27,7 @@
 <div dir="ltr">
 
 ```bash
-npx skills add EngDawood/awesome-arabic-claude-skills --skill doc-to-word-rtl
+npx skills add arabic-ai-lab/awesome-arabic-claude-skills --skill doc-to-word-rtl
 ```
 
 </div>
@@ -37,7 +37,7 @@ npx skills add EngDawood/awesome-arabic-claude-skills --skill doc-to-word-rtl
 <div dir="ltr">
 
 ```
-/plugin marketplace add EngDawood/awesome-arabic-claude-skills
+/plugin marketplace add arabic-ai-lab/awesome-arabic-claude-skills
 /plugin install doc-to-word-rtl@awesome-arabic-claude-skills
 ```
 

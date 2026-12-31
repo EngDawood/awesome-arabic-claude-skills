@@ -383,12 +383,12 @@ def collect_native_skills(sources: list, synced_meta: dict = None) -> tuple[list
                 url = (
                     source_info.get("url")
                     if is_synced and source_info.get("url")
-                    else f"https://github.com/EngDawood/awesome-arabic-claude-skills/tree/main/skills/{folder_name}"
+                    else f"https://github.com/arabic-ai-lab/awesome-arabic-claude-skills/tree/main/skills/{folder_name}"
                 )
                 install_cmd = (
                     source_info.get("install_cmd")
                     if is_synced and source_info.get("install_cmd")
-                    else f"npx skills add EngDawood/awesome-arabic-claude-skills --skill {name}"
+                    else f"npx skills add arabic-ai-lab/awesome-arabic-claude-skills --skill {name}"
                 )
 
                 skills.append(
@@ -416,7 +416,14 @@ def owner_of(upstream_repo: str = None) -> str:
         repo = re.sub(r"^https?://github\.com/", "", upstream_repo).strip("/")
         if "/" in repo:
             return repo.split("/")[0]
-    return "EngDawood"
+    return "arabic-ai-lab"
+
+
+def author_of(owner: str) -> dict:
+    """Author entry for the marketplace: this repo's author for their own accounts."""
+    if owner in ("arabic-ai-lab", "EngDawood"):
+        return {"name": "Dawood Saleh", "url": "https://dwdlab.dev"}
+    return {"name": owner}
 
 
 def collect_commands() -> list:
@@ -548,7 +555,7 @@ def build_marketplace(skills: list) -> dict:
             "name": s["name"],
             "source": f"./skills/{folder}",
             "description": s["description"],
-            "author": {"name": s["owner"]},
+            "author": author_of(s["owner"]),
             "homepage": s["url"],
             "category": s["category"],
         }
@@ -556,7 +563,7 @@ def build_marketplace(skills: list) -> dict:
     return {
         "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
         "name": "awesome-arabic-claude-skills",
-        "owner": {"name": "EngDawood", "url": "https://github.com/EngDawood"},
+        "owner": {"name": "Dawood Saleh", "url": "https://dwdlab.dev"},
         "metadata": {
             "description": "Arabic skills for Claude Code: RTL engineering, Arabic documents, subtitling and more. Each skill installs as its own plugin.",
         },

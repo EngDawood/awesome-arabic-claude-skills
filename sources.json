@@ -1,6 +1,6 @@
 [
   {
-    "repo": "EngDawood/arabic-video-subtitles-skill",
+    "repo": "arabic-ai-lab/arabic-video-subtitles-skill",
     "dir": "skills/arabic-subtitling-guidelines",
     "name": "arabic-subtitling",
     "title_ar": "معايير الترجمة المرئية والتفريغ العربي (Netflix TTSG)",
@@ -14,7 +14,7 @@
     "repo": "muhmoosa/claude-arabic-docs"
   },
   {
-    "repo": "EngDawood/claude-doc-to-docx-arabic"
+    "repo": "arabic-ai-lab/claude-doc-to-docx-arabic"
   },
   {
     "repo": "karem505/karem-arabic-presentation",

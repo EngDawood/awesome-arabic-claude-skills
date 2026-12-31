@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "awesome-arabic-claude-skills",
   "owner": {
-    "name": "EngDawood",
-    "url": "https://github.com/EngDawood"
+    "name": "Dawood Saleh",
+    "url": "https://dwdlab.dev"
   },
   "metadata": {
     "description": "Arabic skills for Claude Code: RTL engineering, Arabic documents, subtitling and more. Each skill installs as its own plugin."
@@ -14,9 +14,10 @@
       "source": "./skills/arabic-docx",
       "description": "Builds Arabic right-to-left Word .docx files (Saudi thesis house style; English in APA 7), from a Claude Doc or written directly. Use for Claude Doc to Word (تحويل المستند إلى ورد), a Word file with no Claude Doc (docx مباشرة), or a formal report with cover and contents (غلاف + فهرس).",
       "author": {
-        "name": "EngDawood"
+        "name": "Dawood Saleh",
+        "url": "https://dwdlab.dev"
       },
-      "homepage": "https://github.com/EngDawood/claude-doc-to-docx-arabic/tree/main/skills/arabic-docx",
+      "homepage": "https://github.com/arabic-ai-lab/claude-doc-to-docx-arabic/tree/main/skills/arabic-docx",
       "category": "Documents & Academic Writing"
     },
     {
@@ -24,9 +25,10 @@
       "source": "./skills/arabic-localization-rtl",
       "description": "Guide Arabic software localization, RTL layout adaptation, bidirectional text (BiDi) handling, Arabic typography, and pluralization. Use when building or refactoring UI components for Arabic, adapting CSS/Tailwind for RTL, handling mixed Arabic/English strings, or configuring i18next/Intl for Arabic locales (ar-SA, ar-EG, ar).",
       "author": {
-        "name": "EngDawood"
+        "name": "Dawood Saleh",
+        "url": "https://dwdlab.dev"
       },
-      "homepage": "https://github.com/EngDawood/awesome-arabic-claude-skills/tree/main/skills/arabic-localization-rtl",
+      "homepage": "https://github.com/arabic-ai-lab/awesome-arabic-claude-skills/tree/main/skills/arabic-localization-rtl",
       "category": "Software & RTL Engineering"
     },
     {
@@ -44,9 +46,10 @@
       "source": "./skills/arabic-subtitling",
       "description": "Guidelines and QC tooling for adding Arabic subtitles or captions to video - Arabic-to-Arabic captions (transcription, SDH) and translated subtitles (English or other language into Modern Standard Arabic). Covers Netflix Timed Text Style Guide rules (42 chars/line, 2 lines, reading speed, timing/gaps/shot changes, numbers, quotes, ellipses, diacritics, songs, forced narratives), translation strategies for cultural references, and an SRT/VTT checker script. Use this skill whenever the user wants Arabic subtitles, captions, ترجمة فيديو, ترجمة مرئية, تفريغ نصي, تسميات توضيحية, SRT/VTT/TTML files, burning captions into a video, translating a video transcript to Arabic, or reviewing/fixing existing Arabic subtitles - even if they never say \"Netflix\" or \"style guide\".",
       "author": {
-        "name": "EngDawood"
+        "name": "Dawood Saleh",
+        "url": "https://dwdlab.dev"
       },
-      "homepage": "https://github.com/EngDawood/arabic-video-subtitles-skill/tree/main/skills/arabic-subtitling-guidelines",
+      "homepage": "https://github.com/arabic-ai-lab/arabic-video-subtitles-skill/tree/main/skills/arabic-subtitling-guidelines",
       "category": "Media & Localization"
     },
     {
@@ -64,9 +67,10 @@
       "source": "./skills/doc-to-word-rtl",
       "description": "Exports a Claude Doc (claude.ai artifact link) to a Word .docx, Arabic docs in a right-to-left Saudi thesis house style and English docs in APA 7. Use when asked to turn a Claude Doc into Word, docx, ملف وورد or تحويل المستند إلى ورد. Also read for a formal Arabic Word report with a cover page, table of contents and APA references (docx فورمال, غلاف + فهرس).",
       "author": {
-        "name": "EngDawood"
+        "name": "Dawood Saleh",
+        "url": "https://dwdlab.dev"
       },
-      "homepage": "https://github.com/EngDawood/awesome-arabic-claude-skills/tree/main/skills/doc-to-word-rtl",
+      "homepage": "https://github.com/arabic-ai-lab/awesome-arabic-claude-skills/tree/main/skills/doc-to-word-rtl",
       "category": "Documents & Academic Writing"
     },
     {
@@ -94,7 +98,8 @@
       "source": "./skills/video-caption-mcp",
       "description": "This skill should be used when the user asks to \"caption this video\", \"burn subtitles into this TikTok\", \"translate this reel\", \"add Arabic captions to this video\", \"subtitle this YouTube short\", \"change the caption font\", \"fix this caption line\", asks how to connect to or use the video-caption MCP server, or mentions its tools by name (submit_job, job_status, get_output, cancel_job, restyle_job, fix_script). Covers connecting to the /mcp endpoint, submitting a caption job, polling it, returning the finished download link, and restyling, correcting or stopping a job.",
       "author": {
-        "name": "EngDawood"
+        "name": "Dawood Saleh",
+        "url": "https://dwdlab.dev"
       },
       "homepage": "https://github.com/EngDawood/video-caption/tree/main/skills/video-caption-mcp",
       "category": "General"
