@@ -11,12 +11,12 @@
       "title_ar": "تحويل مستندات Claude إلى ورد (عربي RTL و APA)",
       "category": "Documents & Academic Writing",
       "type": "synced",
-      "upstream_repo": "EngDawood/claude-doc-to-docx-arabic",
-      "owner": "EngDawood",
+      "upstream_repo": "arabic-ai-lab/claude-doc-to-docx-arabic",
+      "owner": "arabic-ai-lab",
       "description": "Builds Arabic right-to-left Word .docx files (Saudi thesis house style; English in APA 7), from a Claude Doc or written directly. Use for Claude Doc to Word (تحويل المستند إلى ورد), a Word file with no Claude Doc (docx مباشرة), or a formal report with cover and contents (غلاف + فهرس).",
       "path": "skills/arabic-docx/SKILL.md",
-      "url": "https://github.com/EngDawood/claude-doc-to-docx-arabic/tree/main/skills/arabic-docx",
-      "install_cmd": "npx skills add EngDawood/claude-doc-to-docx-arabic --skill arabic-docx"
+      "url": "https://github.com/arabic-ai-lab/claude-doc-to-docx-arabic/tree/main/skills/arabic-docx",
+      "install_cmd": "npx skills add arabic-ai-lab/claude-doc-to-docx-arabic --skill arabic-docx"
     },
     {
       "id": "arabic-localization-rtl",
@@ -25,11 +25,11 @@
       "category": "Software & RTL Engineering",
       "type": "native",
       "upstream_repo": null,
-      "owner": "EngDawood",
+      "owner": "arabic-ai-lab",
       "description": "Guide Arabic software localization, RTL layout adaptation, bidirectional text (BiDi) handling, Arabic typography, and pluralization. Use when building or refactoring UI components for Arabic, adapting CSS/Tailwind for RTL, handling mixed Arabic/English strings, or configuring i18next/Intl for Arabic locales (ar-SA, ar-EG, ar).",
       "path": "skills/arabic-localization-rtl/SKILL.md",
-      "url": "https://github.com/EngDawood/awesome-arabic-claude-skills/tree/main/skills/arabic-localization-rtl",
-      "install_cmd": "npx skills add EngDawood/awesome-arabic-claude-skills --skill arabic-localization-rtl"
+      "url": "https://github.com/arabic-ai-lab/awesome-arabic-claude-skills/tree/main/skills/arabic-localization-rtl",
+      "install_cmd": "npx skills add arabic-ai-lab/awesome-arabic-claude-skills --skill arabic-localization-rtl"
     },
     {
       "id": "arabic-rtl-docs",
@@ -50,12 +50,12 @@
       "title_ar": "معايير الترجمة المرئية والتفريغ العربي (Netflix TTSG)",
       "category": "Media & Localization",
       "type": "synced",
-      "upstream_repo": "EngDawood/arabic-video-subtitles-skill",
-      "owner": "EngDawood",
+      "upstream_repo": "arabic-ai-lab/arabic-video-subtitles-skill",
+      "owner": "arabic-ai-lab",
       "description": "Guidelines and QC tooling for adding Arabic subtitles or captions to video - Arabic-to-Arabic captions (transcription, SDH) and translated subtitles (English or other language into Modern Standard Arabic). Covers Netflix Timed Text Style Guide rules (42 chars/line, 2 lines, reading speed, timing/gaps/shot changes, numbers, quotes, ellipses, diacritics, songs, forced narratives), translation strategies for cultural references, and an SRT/VTT checker script. Use this skill whenever the user wants Arabic subtitles, captions, ترجمة فيديو, ترجمة مرئية, تفريغ نصي, تسميات توضيحية, SRT/VTT/TTML files, burning captions into a video, translating a video transcript to Arabic, or reviewing/fixing existing Arabic subtitles - even if they never say \"Netflix\" or \"style guide\".",
       "path": "skills/arabic-subtitling/SKILL.md",
-      "url": "https://github.com/EngDawood/arabic-video-subtitles-skill/tree/main/skills/arabic-subtitling-guidelines",
-      "install_cmd": "npx skills add EngDawood/arabic-video-subtitles-skill --skill arabic-subtitling-guidelines"
+      "url": "https://github.com/arabic-ai-lab/arabic-video-subtitles-skill/tree/main/skills/arabic-subtitling-guidelines",
+      "install_cmd": "npx skills add arabic-ai-lab/arabic-video-subtitles-skill --skill arabic-subtitling-guidelines"
     },
     {
       "id": "content-translation",
@@ -77,11 +77,11 @@
       "category": "Documents & Academic Writing",
       "type": "native",
       "upstream_repo": null,
-      "owner": "EngDawood",
+      "owner": "arabic-ai-lab",
       "description": "Exports a Claude Doc (claude.ai artifact link) to a Word .docx, Arabic docs in a right-to-left Saudi thesis house style and English docs in APA 7. Use when asked to turn a Claude Doc into Word, docx, ملف وورد or تحويل المستند إلى ورد. Also read for a formal Arabic Word report with a cover page, table of contents and APA references (docx فورمال, غلاف + فهرس).",
       "path": "skills/doc-to-word-rtl/SKILL.md",
-      "url": "https://github.com/EngDawood/awesome-arabic-claude-skills/tree/main/skills/doc-to-word-rtl",
-      "install_cmd": "npx skills add EngDawood/awesome-arabic-claude-skills --skill doc-to-word-rtl"
+      "url": "https://github.com/arabic-ai-lab/awesome-arabic-claude-skills/tree/main/skills/doc-to-word-rtl",
+      "install_cmd": "npx skills add arabic-ai-lab/awesome-arabic-claude-skills --skill doc-to-word-rtl"
     },
     {
       "id": "humanpen",

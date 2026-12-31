@@ -23,13 +23,13 @@ If something goes wrong along the way, it names the cause, proposes a fix to the
 ### Claude Code / any agent that supports `skills`
 
 ```bash
-npx skills add EngDawood/awesome-arabic-claude-skills --skill doc-to-word-rtl
+npx skills add arabic-ai-lab/awesome-arabic-claude-skills --skill doc-to-word-rtl
 ```
 
 ### Claude Code plugin
 
 ```
-/plugin marketplace add EngDawood/awesome-arabic-claude-skills
+/plugin marketplace add arabic-ai-lab/awesome-arabic-claude-skills
 /plugin install doc-to-word-rtl@awesome-arabic-claude-skills
 ```
 

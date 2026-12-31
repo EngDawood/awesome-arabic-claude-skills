@@ -51,7 +51,7 @@ Build the final file with the script. The connector's own `docx` export carries 
    - Name the defect and its root cause in one line each, then propose the smallest change that prevents it: the script, the house-style table, or a step here.
    - Make the change only after the user approves the proposal.
    - Apply it in a working copy of this skill, rerun steps 5 and 6 on the same doc, and send the user the new .docx.
-   - Once the user confirms the new output is correct, write the change into the skill's source, `EngDawood/claude-doc-to-docx-arabic` (`skills/arabic-docx`): a pull request that bumps `version` in `.claude-plugin/plugin.json`. For a copy installed in Claude (claude.ai / Cowork) as a `.plugin` file, also repackage it with the `cowork-plugin` skill (customize mode).
+   - Once the user confirms the new output is correct, write the change into the skill's source, `arabic-ai-lab/claude-doc-to-docx-arabic` (`skills/arabic-docx`): a pull request that bumps `version` in `.claude-plugin/plugin.json`. For a copy installed in Claude (claude.ai / Cowork) as a `.plugin` file, also repackage it with the `cowork-plugin` skill (customize mode).
    - A defect the user declines stays as it is; keep the deliverable from step 7.
 
 ## Arabic house style (`md_to_docx_rtl.py`)
